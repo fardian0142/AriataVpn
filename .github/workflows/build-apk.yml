@@ -27,7 +27,7 @@ jobs:
       XRAY_RELEASE_TAG: "v26.12.11"
     steps:
       - name: Checkout source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 1
 
