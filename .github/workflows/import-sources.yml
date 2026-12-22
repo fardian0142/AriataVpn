@@ -54,6 +54,8 @@ jobs:
 
           # Remove all README variants, Git metadata, and submodule declarations.
           find "$SRC" -type f -iname 'README*' -delete
+          # Workflow files require a separate authorized write on the destination.
+          find "$SRC" -path '*/.github/workflows/*' -type f -delete
           find "$SRC" -name .git -exec rm -rf {} +
           find "$SRC" -type f -name .gitmodules -delete
 
